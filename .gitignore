@@ -1,0 +1,28 @@
+# Build directories (including FetchContent _deps inside build/)
+build/
+cmake-build-*/
+out/
+
+# CMake generated files (in case of accidental in-source configure)
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+CMakeUserPresets.json
+_deps/
+
+# Compiled binaries & object files
+*.o
+*.obj
+*.a
+*.dylib
+*.so
+*.out
+*.dSYM/
+
+# macOS & Editor clutter
+.DS_Store
+.cache/
+.vscode/

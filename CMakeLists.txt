@@ -28,7 +28,7 @@ target_compile_options(
 
 add_executable(
     exchange
-    src/exchnage.cpp
+    src/exchange_main.cpp
 )
 
 target_link_libraries(
